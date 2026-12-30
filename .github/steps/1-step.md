@@ -113,6 +113,8 @@ Before we dive into MCP, let's start up our development environment and refamili
 
 1. In the `.vscode/mcp.json` file, click the **Start** button and accept the prompt to authenticate with GitHub. This has just informed GitHub Copilot of the MCP server's capabilities.
 
+   If VS Code reports **"Cannot start an MCP server before the session runtime has been created. Send a message first."**, send a brief message in Agent chat (for example, `Hi`) to initialize the session runtime, then click **Start** again.
+
    <img width="350" alt="mcp.json file showing start button" src="https://github.com/user-attachments/assets/15a3d885-1c13-40b4-8d59-87b478ddd8a0" />
 
    <img width="350" alt="allow authentication prompt" src="https://github.com/user-attachments/assets/f5ec128d-9924-454b-8ab4-3f43ebc83cfc" /><br/>
@@ -141,5 +143,6 @@ Make sure:
 
 - Your `.vscode/mcp.json` file is similar to the example provided.
 - You pushed the changes to the `main` branch.
+- If starting the MCP server reports that the session runtime has not been created, send a message in Agent chat first and try **Start** again.
 
 </details>
